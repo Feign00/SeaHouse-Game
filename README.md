@@ -4,9 +4,9 @@
 
 **一块检修筏，一只橙色应急箱。频道 07 里，还有人在等你点灯。**
 
-Windows 64 位　·　键鼠操作　·　单人离线　·　生存版 1.2.0
+Windows 64 位　·　键鼠操作　·　单人离线　·　生存版 1.2.1
 
-[**下载游戏 · 191.4 MiB**](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.0/SeaHouse-1.2.0-Win64.zip)　｜　[**看 28.8 秒实机**](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.0/SeaHouse-Survival-120.mp4)　｜　[本次更新](https://github.com/Feign00/SeaHouse-Game/releases/tag/v1.2.0)
+[**下载游戏 · 191.4 MiB**](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.1/SeaHouse-1.2.1-Win64.zip)　｜　[**看 28.8 秒实机 · 1.2.0**](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.1/SeaHouse-Survival-120.mp4)　｜　[本次更新](https://github.com/Feign00/SeaHouse-Game/releases/tag/v1.2.1)
 
 </div>
 
@@ -20,9 +20,23 @@ Windows 64 位　·　键鼠操作　·　单人离线　·　生存版 1.2.0
 | ![夜里打开探照灯寻找漂浮物](media/survival/night.jpg) | ![潜到沉船旁找到航标芯](media/survival/dive.jpg) |
 | **夜捞** · 蓄好电，灯光扫过漂流物 | **深潜** · 找到航标芯，给返程留足氧气 |
 
+*图片与短片录自 1.2.0。1.2.1 调整了设备获取和工坊画面。*
+
+## 1.2.1 设备回收
+
+开局应急箱只送一台基础手摇净水器和口粮。**其余机器都要亲手打捞。** 先把箱子拉上筏，或潜水系绳带回，再清理、鉴定和安装。木板、绳和金属只够做安装底座。工坊写着「打捞目标」时，展示的是要找的货箱。
+
+| 设备 | 去哪里找 |
+| --- | --- |
+| 电鳗发电机 | 喝过水并捞起松木浮箱后，按 **Q** 找黄带线圈箱。 |
+| 河豚制氧机 | 线圈箱鉴定后，第二天到沉城湾找双瓶气泵箱。 |
+| 自动打捞机、避雷针发电机 | 找黄色拖网绞盘箱。夜捞时留意搭着铜杆的红色引雷装置箱。 |
+| 鲨鱼搅拌机 | 从黄梯下到浅礁，找到搅拌机箱，系绳带回。 |
+| 尿液过滤器、双桶洗护机 | 到沉城湾分别找绿色回收净化箱和挂网双桶。 |
+
 ## 第一次出海
 
-完整解压 **SeaHouse-1.2.0-Win64.zip**，在解压目录双击 **开始游戏.cmd** 或 **SeaHouse.exe**。请让 Engine 和 SeaHouse 文件夹留在程序旁边。需要支持 DirectX 11 的 Windows 64 位电脑。如果系统提示缺少 VC 运行库，使用包内的 `Engine\Extras\Redist\en-us\vc_redist.x64.exe`。
+完整解压 **SeaHouse-1.2.1-Win64.zip**，在解压目录双击 **开始游戏.cmd** 或 **SeaHouse.exe**。请让 Engine 和 SeaHouse 文件夹留在程序旁边。需要支持 DirectX 11 的 Windows 64 位电脑。如果系统提示缺少 VC 运行库，使用包内的 `Engine\Extras\Redist\en-us\vc_redist.x64.exe`。
 
 1. 选「新的航程」，按 **E**。从黄梯旁的橙色箱子领取手摇净水器和一份口粮。**Tab** 换边，**WASD** 微调，**E** 放下。
 2. 走近机器按 **E**，**F** 接管，按住左键摇泵。满杯后按两次 **E**，先拿杯再喝水。接下来的 3 分钟收线速度提高 25%，深潜多 15 秒氧气。
@@ -46,6 +60,10 @@ Windows 64 位　·　键鼠操作　·　单人离线　·　生存版 1.2.0
 
 甲板上按 **Esc** 暂停，按 **Q** 保存退出。标题页用 **A / D** 切换航程，**R** 重看序章。接续旧存档时，新版使用独立文件。备份时请先退出游戏，复制整个 `%LOCALAPPDATA%\SeaHouse\Saved\SaveGames` 文件夹。
 
-[完整中文操作说明](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.0/SeaHouse-Guide-120.txt) · [许可与第三方组件](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.0/ThirdPartyNotices.txt) · [ZIP 校验文件](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.0/SeaHouse-1.2.0-Win64.zip.sha256) · [上一版 1.1.0](https://github.com/Feign00/SeaHouse-Game/releases/tag/v1.1.0)
+**旧档接续**　从 1.2.0 新开的航程会保留已捞回的设备。更早的航程如果已经迁入过 1.2.0，请保留同一栏位的早期存档。新版会把旧工坊直接建造的机器放回打捞池。找不到可核对的前代记录时，四台工坊设备需要重新打捞。原文件保留，1.2.1 的新进度单独保存。
 
-如需核对下载文件，在下载目录的 PowerShell 中运行 `Get-FileHash .\SeaHouse-1.2.0-Win64.zip -Algorithm SHA256`。本版 ZIP 的 SHA-256 为 `DF2848CA428576B8CF8A5FB2E494298910D4A57B1DF0853418888D23E9B64C27`。
+本版完成 Windows 编译和打包，未进行本版实机回归或自动化测试。
+
+[完整中文操作说明](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.1/SeaHouse-Guide-121.txt) · [许可与第三方组件](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.1/ThirdPartyNotices.txt) · [ZIP 校验文件](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.1/SeaHouse-1.2.1-Win64.zip.sha256) · [上一版 1.2.0](https://github.com/Feign00/SeaHouse-Game/releases/tag/v1.2.0)
+
+如需核对下载文件，在下载目录的 PowerShell 中运行 `Get-FileHash .\SeaHouse-1.2.1-Win64.zip -Algorithm SHA256`。本版 ZIP 的 SHA-256 为 `FAE59BD39AB7B1A1B0D1EA2A0CDC736A32C607EE841653B905A9721871562029`。
