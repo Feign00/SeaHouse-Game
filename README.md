@@ -1,88 +1,43 @@
 <div align="center">
 
-<img src="media/hero.jpg" alt="海上那栋楼 SeaHouse 游戏实机主菜单" width="100%">
+# 海上那栋楼
 
-# 海上那栋楼 · SeaHouse
+**一块检修筏，一只橙色应急箱。频道 07 里，还有人在等你点灯。**
 
-**海水吞没了城市。在一块浮木之上，重建你的家。**
+Windows 64 位　·　键鼠操作　·　单人离线　·　生存版 1.2.0
 
-`Windows 64-bit` · `v1.1.0` · `单机生存建造` · `海底探索`
-
-[**↓ 免费下载 Windows 版（约 199 MB）**](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.1.0/SeaHouse-1.1.0-Win64.zip)  |  [完整实机演示（6 分钟）](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.1.0/SeaHouse-Shipping-110.mp4)  |  [版本详情](https://github.com/Feign00/SeaHouse-Game/releases/tag/v1.1.0)
+[**下载游戏 · 191.4 MiB**](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.0/SeaHouse-1.2.0-Win64.zip)　｜　[**看 28.8 秒实机**](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.0/SeaHouse-Survival-120.mp4)　｜　[本次更新](https://github.com/Feign00/SeaHouse-Game/releases/tag/v1.2.0)
 
 </div>
 
-## 关于游戏
+洪水漫过城市，码头的缆绳断了。先滤一杯能喝的水，再想办法搭个能睡的地方。等你把海面漂来的机器修好，就可以在夜里点亮探照灯，潜到沉城湾的沉船边，找回小满号需要的航标芯。
 
-灾后世界被海水淹没，陆地只剩残存的楼群。你从一块简陋的木筏出发，靠漂来的物资和打捞到的旧设备解决饮水、电力与庇护问题。白天收集物资，夜晚点亮探照灯，修复制氧设备后潜入海底寻找沉没的物品。最终，让孤零零的木筏变成能够接纳幸存者的海上家园。
+## 第一次出海
 
-<img src="media/ocean-haven.jpg" alt="夕阳下的海上家园与幸存者船只，游戏实机画面" width="100%">
+完整解压 **SeaHouse-1.2.0-Win64.zip**，在解压目录双击 **开始游戏.cmd** 或 **SeaHouse.exe**。请让 Engine 和 SeaHouse 文件夹留在程序旁边。需要支持 DirectX 11 的 Windows 64 位电脑。如果系统提示缺少 VC 运行库，使用包内的 `Engine\Extras\Redist\en-us\vc_redist.x64.exe`。
 
-## 核心玩法
+1. 选「新的航程」，按 **E**。从黄梯旁的橙色箱子领取手摇净水器和一份口粮。**Tab** 换边，**WASD** 微调，**E** 放下。
+2. 走近机器按 **E**，**F** 接管，按住左键摇泵。满杯后按两次 **E**，先拿杯再喝水。接下来的 3 分钟收线速度提高 25%，深潜多 15 秒氧气。
+3. 按 **I** 吃东西。按 **Q** 转向目标，走到筏头再按 **Q** 找松木浮箱，按住左键抛钩和收线。重货绷得太紧就松手或用右键卸力。
+4. 有了 2 木板、1 绳和 1 防雨布，按 **Tab** 搭第一间避雨屋。画面左上角显示下一步，**H** 翻指南，**J** 听频道 07。
 
-### 01 / 从一块木筏开始
+## 活下来，再把人接回来
 
-瞄准漂浮物、抛出打捞工具，亲手将物资拖回甲板。木材、零件和未知设备是建设的基础。
+| 想做的事 | 从这里开始 |
+| --- | --- |
+| 找食物 | 捞白色补给箱，或在筏头按 **L**，等浮漂下沉再收鱼。在 **I** 的住处页装小铁炉，就能煮鱼汤。 |
+| 找机器 | 海面按 **G** 换目标。按 **U** 查线索，目标进入范围后按 **E** 对准。捞回实物后翻面擦洗，再用物资安装。 |
+| 不想一直手动收线 | 第一海区找拖网绞盘箱。若夜捞没遇到，白天按 **M** 回第一海区，继续回收普通物资，等新箱漂进范围。装好后每 18 秒一筐，通电后每 10 秒一筐。网满了在 **U** 里清网。 |
+| 夜捞和供电 | 修好电鳗发电机，在筏头按 **T** 蓄电。**F** 给住所送电，夜捞时 **F** 开灯。照到反光带后再抛钩。引雷装置箱会在夜里漂来。 |
+| 下水找装备 | 在黄梯旁按 **E**，或直接按 **V**。先去浅礁找防水袋和搅拌机箱，出现顺序会变化。找回潜水服，装好河豚制氧机，充满气瓶后再到沉城湾深潜。 |
+| 水下带货 | **WASD** 游动，空格上浮，**C** 下潜。轻按 **Q** 探测，长按转向。靠近目标按住 **F** 系绳，至少留 3 秒按 **E** 带回。缺氧会丢失未送回的货物，有绳时还会损耗一根。 |
+| 建起补给循环 | **I** 添置背包、吊床、炉子、密封柜和菜箱。**Z** 在筏边解手，有潜水舱后可在室内收集。尿液过滤器产出的灌溉水用来种菜。通电的鲨鱼搅拌机会分拣拖网收获。 |
+| 扩建和救援 | 中级住所需要已安装的发电机和制氧机、建材及电力。再备齐潜水服、夜捞电缆和航标芯，建灯塔、接应小满号。给值班员留一餐和电力，按 **J** 安排值守，继续自由出海。 |
 
-<img src="media/01-salvage.gif" alt="实机动图：在木筏边拉回漂浮箱子" width="100%">
+## 留好你的航程
 
-### 02 / 打捞、清洁、鉴定
+甲板上按 **Esc** 暂停，按 **Q** 保存退出。标题页用 **A / D** 切换航程，**R** 重看序章。接续旧存档时，新版使用独立文件。备份时请先退出游戏，复制整个 `%LOCALAPPDATA%\SeaHouse\Saved\SaveGames` 文件夹。
 
-每一台关键设备都需要亲自获取。擦除盐壳、鉴定用途、准备安装材料，把海上废品变成可用机器。
+[完整中文操作说明](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.0/SeaHouse-Guide-120.txt) · [许可与第三方组件](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.0/ThirdPartyNotices.txt) · [ZIP 校验文件](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.2.0/SeaHouse-1.2.0-Win64.zip.sha256) · [上一版 1.1.0](https://github.com/Feign00/SeaHouse-Game/releases/tag/v1.1.0)
 
-<img src="media/02-identify.gif" alt="实机动图：擦除盐壳并鉴定手摇海水过滤器" width="100%">
-
-### 03 / 过滤海水，建立生存系统
-
-安装过滤器、连接水管、手动泵水，获得饮用水。饮水带来临时增益；之后利用发电和自动打捞设备降低重复劳动。
-
-<img src="media/03-filter.gif" alt="实机动图：接入管道并手摇过滤海水" width="100%">
-
-### 04 / 建造庇护所
-
-用捡来的旧木板与金属逐步建起住所。高级庇护所需要准备物资和必要设备，不会直接解锁。
-
-<img src="media/05-shelter.gif" alt="实机动图：走近并进入简陋的木质庇护所" width="100%">
-
-### 05 / 潜入海底
-
-启用制氧设备后，以第三人称在海底搜索残骸、定位物资、挂钩回收。氧气有限，耗尽会受到惩罚，需要规划返回路线。
-
-<img src="media/04-dive.gif" alt="实机动图：游向沉船并挂钩打捞设备" width="100%">
-
-## 设备与探索
-
-| 自动打捞机 | 电鳗发电系统 |
-| :---: | :---: |
-| ![自动打捞机实机](media/automatic-salvage.jpg) | ![电鳗发电实机](media/eel-generator.jpg) |
-| 用机械收集漂浮物 | 逐步建立电力供给 |
-| **避雷针发电机** | **鲨鱼搅拌机** |
-| ![避雷针发电机实机](media/lightning-rod.jpg) | ![鲨鱼搅拌机实机](media/shark-mixer.jpg) |
-| 收集雷电能量 | 解锁新的物资处理方式 |
-| **尿液过滤器** | **制氧设备** |
-| ![尿液过滤器实机](media/urine-filter.jpg) | ![制氧设备实机](media/oxygen-machine.jpg) |
-| 循环利用资源 | 为水下探索做好准备 |
-| **夜间打捞** | **接纳幸存者** |
-| ![夜晚照明打捞实机](media/night-salvage.jpg) | ![幸存者与高级庇护所实机](media/survivor.jpg) |
-| 用灯光在黑暗中寻找物资 | 扩建家园并迎接新的住客 |
-
-> 本页截图及 GIF 均来自 v1.1.0 实际游戏画面，不是概念图或预渲染宣传图。
-
-## 开始游玩
-
-1. [下载 SeaHouse-1.1.0-Win64.zip](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.1.0/SeaHouse-1.1.0-Win64.zip)。
-2. 完整解压到本地文件夹，不要在压缩包内直接启动。
-3. 双击 `开始游戏.cmd`，按游戏内提示进入生存流程。
-
-系统：Windows 64 位，Direct3D 11。压缩包内包含试玩说明及第三方许可。
-
-- [完整游玩演示 MP4](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.1.0/SeaHouse-Shipping-110.mp4)
-- [操作演示 MP4](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.1.0/SeaHouse-Handling-110.mp4)
-- [下载校验 SHA-256](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.1.0/SeaHouse-1.1.0-Win64.zip.sha256)
-- [第三方素材许可](https://github.com/Feign00/SeaHouse-Game/releases/download/v1.1.0/ThirdPartyNotices.txt)
-
-欢迎通过 [Issues](https://github.com/Feign00/SeaHouse-Game/issues) 反馈游戏问题、复现步骤或玩法建议。
-
----
-
-<sub>SeaHouse · Windows 独立游戏发行仓库 · 此处仅提供可运行游戏、实机演示与发行资料。</sub>
+如需核对下载文件，在下载目录的 PowerShell 中运行 `Get-FileHash .\SeaHouse-1.2.0-Win64.zip -Algorithm SHA256`。本版 ZIP 的 SHA-256 为 `DF2848CA428576B8CF8A5FB2E494298910D4A57B1DF0853418888D23E9B64C27`。
